@@ -1,0 +1,87 @@
+.outsideContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.pageWrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+h1{
+  margin-left: 30px;
+}
+.pageContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  overflow: auto;
+}
+
+.sectionsWrapper {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  padding: 0 20px 20px 20px;
+}
+
+.leftSection {
+  flex: 1;
+}
+
+.rightSection {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  background-color: #f9f9f9;
+}
+
+.inventoryForm {
+  flex: 1;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.select {
+  width: 150px;
+  height: 30px;
+  border-radius: 8px;
+}
+
+.confirmBtn {
+  display: flex;
+  margin-top: 10px;
+  background-color: #ED1E28;
+  color: white;
+  width: 150px;
+  height: 30px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.inputGroup {
+  background-color: #f9f9f9;
+  margin-bottom: 10px;
+}
+
+.productDetailsWrapper {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  margin-right: 40px;
+}
+
+footer {
+  margin-top: auto;
+}
+
+label {
+  margin-right: 10px;
+}

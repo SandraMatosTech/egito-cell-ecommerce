@@ -1,0 +1,42 @@
+.componentContainer{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.infoContainer{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 2vh;
+    border-bottom: 1.5px solid rgba(0, 0, 0, 0.363);
+    border-left: 1.5px solid rgba(0, 0, 0, 0.363);
+    border-right: 1.5px solid rgba(0, 0, 0, 0.363);
+}
+
+.infoContainer div{
+    text-align: start;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.infoContainer div span{
+    font-weight: bold;
+}
+
+.titleContainer{
+    background-color: #ED1E28;
+    border-radius: 10px 10px 0px 0px;
+    padding: 2vh;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.trendIndicator{
+    position: relative;
+    top: 15px;
+    left: -15px;
+}

@@ -1,0 +1,11 @@
+.layoutContainer{
+    width: 100%;
+    overflow-x: hidden;
+    height: 100vh;
+    max-height: 100%;
+    box-sizing: border-box;
+}
+
+.layoutBody{
+    height: 100%;
+}

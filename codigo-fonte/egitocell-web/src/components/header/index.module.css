@@ -1,0 +1,91 @@
+:root {
+    --red: #ED1E28;
+    --light-red: #FF6B6B;
+}
+
+.headerContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh 5vw;
+    background-color: #fff;
+    margin: 10px;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: hidden;
+    position: sticky;
+}
+
+.logoContainer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    cursor: pointer;
+}
+
+.mainLogo {
+    width: 150px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+}
+
+.navItem {
+    text-decoration: none;
+    color: var(--red);
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.navItem:hover {
+    color: var(--light-red);
+    cursor: pointer;
+}
+
+.navItem:active {
+    color: var(--red);
+}
+
+.logoutContainer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    cursor: pointer; 
+}
+
+.logoutLogo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    transition: transform 0.2s ease, filter 0.2s ease; 
+}
+
+.logoutLogo:hover {
+    transform: scale(1.1); 
+    filter: brightness(0) saturate(100%) invert(33%) sepia(93%) saturate(6595%) hue-rotate(0deg) brightness(106%) contrast(106%); /* Deixa o ícone vermelho */
+}
+
+@media (max-width: 767px) {
+    .headerContainer {
+        flex-direction: column;
+        gap: 1.5vh;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 2vh;
+    }
+
+    .mainLogo {
+        width: 150px;
+    }
+
+    .navItem {
+        font-size: 1rem;
+    }
+}

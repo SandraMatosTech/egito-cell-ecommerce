@@ -1,0 +1,14 @@
+.footerContainer{
+    background-color: #ED1E28;
+    color: white;
+    font-weight: bold;
+    width: 100%;
+    position: relative;;
+    bottom: 0px;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}

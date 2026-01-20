@@ -1,0 +1,66 @@
+.pageContainer{
+    height: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding-top: 4vh;
+    padding-left: 1vh;
+    padding-right: 1vh;
+    background-color: #f9f9f9;
+}
+
+
+.pageContainer table{
+    width: 100%;
+    text-align: center;
+   
+}
+
+.outsideContainer{
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding: 4vh;
+    padding-top: 2vh;
+}
+
+.vendasTitle{
+    border-bottom: 1.5px solid rgba(0, 0, 0, 0.363);
+    padding: 0.8vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.salesTable{
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid rgba(0, 0, 0, 0.363);
+}
+
+.salesTable th{
+    border: 1px solid #ED1E28;
+    background-color: #ED1E28;
+    color: white;
+    padding: 1vh;
+}
+
+.salesTable td{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.363);
+    padding: 0.5vh;
+}
+
+
+
+
+.cadastrarButton{
+    display: flex;
+    background-color: #ED1E28;
+    padding: 1.5vh;
+    font-weight: bold;
+    border-radius: 10px;
+    justify-content: center;
+    column-gap: 0.8vh;
+    align-items: center;
+    cursor: pointer;
+}

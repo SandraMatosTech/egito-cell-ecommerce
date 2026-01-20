@@ -1,0 +1,104 @@
+.outsideContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+h1{
+  margin-left: 30px;
+}
+
+.pageWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageContainer {
+  flex: 1;
+  padding: 20px;
+}
+
+.sectionsContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.leftSection {
+  width: 40%;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: flex-start;
+}
+
+
+.inputRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-radius: 8px;
+}
+
+.inputRow label {
+  font-weight: bold;
+}
+
+.inputRow input,
+.inputRow select {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.leftSection button {
+  padding: 10px 16px;
+  background-color: #ED1E28;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.leftSection button:hover {
+  background-color: #fa7171;
+}
+
+.leftSection button:active {
+  background-color: #f89e9e;
+  transform: scale(0.98);
+}
+
+.rightSection {
+  width: 40%;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: flex-start;
+  text-align: center;
+}
+
+.previewImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  max-height: 200px; 
+  object-fit: contain;
+}
+
